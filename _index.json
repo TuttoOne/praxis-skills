@@ -1,0 +1,88 @@
+{
+  "description": "Auto-generated manifest of the Praxis skill library. Do not hand-edit.",
+  "skills": [
+    {
+      "role": "Due-diligence investigator",
+      "use_case": "integrity due-diligence report on a subject from a folder of source documents",
+      "archetype": "A",
+      "data_types": [
+        "Companies House filings",
+        "court judgments",
+        "press articles",
+        "Land Registry records",
+        "sanctions screens",
+        "field notes"
+      ],
+      "last_updated": "2026-06-04",
+      "built_with": "plato",
+      "path": "by-archetype/A-investigator/skill.md"
+    },
+    {
+      "role": "Data analyst (regulated environment)",
+      "use_case": "like-for-like comparison report across vendor or provider submissions",
+      "archetype": "B",
+      "data_types": [
+        "RFI responses",
+        "vendor submissions",
+        "provider questionnaires"
+      ],
+      "last_updated": "2026-06-04",
+      "built_with": "plato",
+      "path": "by-archetype/B-data-analyst/skill.md"
+    },
+    {
+      "role": "Finance / operations knowledge worker",
+      "use_case": "extract structured rows from a folder of similar documents (invoices, receipts, contracts)",
+      "archetype": "D",
+      "data_types": [
+        "supplier invoices",
+        "receipts",
+        "purchase orders"
+      ],
+      "last_updated": "2026-06-04",
+      "built_with": "plato",
+      "path": "by-archetype/D-knowledge-worker/skill.md"
+    },
+    {
+      "role": "Content lead / marketer",
+      "use_case": "draft a new post in the firm's house voice, anchored to past posts",
+      "archetype": "F",
+      "data_types": [
+        "past blog posts",
+        "newsletters",
+        "thought-leadership articles"
+      ],
+      "last_updated": "2026-06-04",
+      "built_with": "plato",
+      "path": "by-archetype/F-creative-house-style/skill.md"
+    },
+    {
+      "role": "Business development / sales",
+      "use_case": "generate one tailored proposal per customer from a folder plus a shared knowledge base",
+      "archetype": "H",
+      "data_types": [
+        "customer briefs",
+        "account notes",
+        "shared knowledge base"
+      ],
+      "last_updated": "2026-06-04",
+      "built_with": "plato",
+      "path": "by-archetype/H-outreach-proposal/skill.md"
+    },
+    {
+      "role": "Executive / operator / managing partner",
+      "use_case": "one-page executive brief consolidating retainers, P&L, board pack, pipeline",
+      "archetype": "I",
+      "data_types": [
+        "retainer letters",
+        "P&L commentary",
+        "board pack extracts",
+        "partner notes",
+        "pipeline snapshots"
+      ],
+      "last_updated": "2026-06-04",
+      "built_with": "plato",
+      "path": "by-archetype/I-executive-reader/skill.md"
+    }
+  ]
+}
